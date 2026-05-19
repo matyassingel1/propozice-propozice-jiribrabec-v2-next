@@ -1,0 +1,2 @@
+:HL["/propozice-propozice-jiribrabec-v2-next/_next/static/chunks/060~m_c69agbd.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"ICF5zUpSE9nZ212W35j7M"}
